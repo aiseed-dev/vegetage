@@ -1,6 +1,6 @@
 # Vegetage - 生きた伝統野菜&料理辞典 🌱
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Data%20License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 『Vegetage（ベジテージ）』へようこそ。
@@ -84,5 +84,5 @@ docs/                設計・計画・手順書(aiseed.page の更新・公開�
 
 ## 📜 ライセンス
 
-*   **ソースコード:** [GNU General Public License v3.0](LICENSE.code)
-*   **データ・コンテンツ:** [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE.data)
+*   **ソースコード:** [GNU Affero General Public License v3.0](LICENSE)（2026-12-08 に GPL-3.0 から変更）
+*   **データ・コンテンツ:** [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
