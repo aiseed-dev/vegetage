@@ -1,7 +1,13 @@
 # Vegetage - 生きた伝統野菜&料理辞典 🌱
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Data%20License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+> **このリポジトリは 2026-12-08 に [aiseed-dev/seed](https://github.com/aiseed-dev/seed) の [`vegetage/`](https://github.com/aiseed-dev/seed/tree/main/vegetage) へ移りました。** これからの更新は seed で行います。
+>
+> - 辞典は **https://vegetage.dev** で出します。aiseed.page は、印刷した QR のために vegetage.dev へ飛ばすだけになります
+> - 辞典のデータは CC BY 4.0、コードは AGPL-3.0-or-later です
+> - seed には移していない物: `data_processing/`（ハッカソン版のデータ生成の途中のファイル）、`natural-farming/`（aiseed.dev から写した控え）。どちらも、このリポジトリに残ります
 
 『Vegetage（ベジテージ）』へようこそ。
 このプロジェクトは、AIの力を借りて、世界中に眠る伝統野菜や伝統料理の「物語」を再発見し、未来へ繋ぐためのオープンなデータベースを構築する試みです。
